@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Comiclogged: log, rate and rank every comic you read</title>
+<meta name="claude:search" content="Landing page for Comiclogged, a comic book tracker app. A caped comic hero flies down the page as you scroll with a SWOOSH sound effect. Sections cover features (statuses, ratings out of 10, real comic search, stats, top list), how to install the app on a phone, and how to sign in inside the app so saved libraries follow you. Comic-book art style with halftone dots and thick outlines.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17121f">
+<meta name="description" content="Comiclogged is a free comic book tracker. Log every comic you read, rate it out of 10, search real issues with covers, and see your favorites ranked. Works on Android, iPhone and computers.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://comiclogged.github.io/">
+<meta property="og:url" content="https://comiclogged.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Comiclogged">
+<meta property="og:title" content="Comiclogged: log, rate and rank every comic you read">
+<meta property="og:description" content="A free comic tracker with real covers, ratings out of 10, stats and a top list. Install it on your phone in seconds.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Comiclogged: log, rate and rank every comic you read">
+<meta name="twitter:description" content="A free comic tracker with real covers, ratings out of 10, stats and a top list.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Comiclogged","url":"https://comiclogged.github.io/","applicationCategory":"EntertainmentApplication","operatingSystem":"Android, iOS, Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Log, rate out of 10 and rank every comic you read."}</script>
+<style>
+:root{--ink:#17121f;--paper:#fff7df;--yellow:#ffd93d;--red:#e63946;--blue:#2f6bff;--pink:#ff3d8b;--green:#2fae5c;--purple:#3a1c7c;--bg:#ffd93d;--dots:rgba(230,57,70,.28);--sub:#4a4258;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b1d4d;--dots:rgba(255,217,61,.14)}}
+:root[data-theme="dark"]{--bg:#2b1d4d;--dots:rgba(255,217,61,.14)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font:500 17px/1.5 'Barlow',system-ui,sans-serif;color:var(--ink);background-color:var(--bg);background-image:radial-gradient(var(--dots) 22%,transparent 24%);background-size:16px 16px;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.bang{font-family:'Bangers',cursive;font-weight:400;letter-spacing:1.5px;line-height:1}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--paper);border-bottom:4px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.brand{font:400 28px 'Bangers',cursive;letter-spacing:2px;text-decoration:none;color:var(--red);text-shadow:2px 2px 0 var(--ink)}
+.nav{display:flex;gap:18px;font-weight:700}.nav a{text-decoration:none}.nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.btn{display:inline-block;font:400 24px/1 'Bangers',cursive;letter-spacing:1.5px;text-decoration:none;color:#fff;background:var(--red);border:4px solid var(--ink);border-radius:12px;padding:14px 22px;box-shadow:6px 6px 0 var(--ink);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:var(--paper);color:var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+section{padding:72px 0;position:relative}
+#top-s{min-height:calc(100vh - 62px);display:flex;align-items:center;padding:40px 0}
+.title{position:relative;max-width:560px}
+.title h1{font-size:clamp(56px,11vw,118px);color:#fff;-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:6px 6px 0 var(--ink);transform:rotate(-3deg);display:inline-block;background:var(--red);border:5px solid var(--ink);padding:10px 18px 6px;box-shadow:9px 9px 0 var(--ink)}
+.tag{margin:34px 0 26px;max-width:460px;font-size:21px;font-weight:600;background:var(--paper);border:4px solid var(--ink);padding:14px 16px;box-shadow:6px 6px 0 var(--ink);position:relative}
+.tag::after{content:"";position:absolute;left:34px;bottom:-22px;border:12px solid transparent;border-top:18px solid var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:44px}
+.page{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.pn{background:var(--paper);border:4px solid var(--ink);border-radius:6px;box-shadow:6px 6px 0 var(--ink);padding:18px;position:relative;overflow:hidden}
+.pn h3{font-size:30px;margin-bottom:8px}.pn p{color:var(--sub);font-weight:500}
+.cap{position:absolute;top:0;left:0;background:var(--yellow);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);font:700 13px 'Barlow',sans-serif;padding:3px 9px}
+.pn .in{margin-top:22px}
+.p1{grid-column:span 4}.p2{grid-column:span 2}.p3{grid-column:span 3}.p4{grid-column:span 3}.p5{grid-column:span 2}.p6{grid-column:span 4}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chip{display:inline-flex;align-items:center;gap:7px;font:700 15px 'Barlow',sans-serif;background:#fff;border:3px solid var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer;transition:transform .12s,background .15s}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed="true"]{background:var(--c);color:#fff;transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+.chip[aria-pressed="true"] i{background:#fff}
+#stmsg{min-height:26px;font-weight:600;color:var(--ink)}
+.big{font:400 96px/1 'Bangers',cursive;color:var(--blue);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:4px 4px 0 var(--ink);display:flex;align-items:center;gap:10px}
+.big svg{width:60px;height:60px;fill:var(--yellow);stroke:var(--ink);stroke-width:2.4}
+.big.pop{animation:pop .35s}
+@keyframes pop{0%{transform:scale(.6) rotate(-6deg)}60%{transform:scale(1.15)}100%{transform:none}}
+.nums{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin-top:12px}
+.nums button{aspect-ratio:1;border:3px solid var(--ink);background:#fff;border-radius:8px;font:400 18px 'Bangers',cursive;cursor:pointer;padding:0}
+.nums button[aria-pressed="true"]{background:var(--yellow);transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.fake{display:flex;align-items:center;gap:10px;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:10px 12px;font-weight:600;color:var(--sub)}
+.bars{display:flex;align-items:flex-end;gap:8px;height:96px;margin-top:12px}
+.bars i{flex:1;background:var(--c);border:3px solid var(--ink);border-bottom-width:4px;transform-origin:bottom;animation:grow .8s both}
+@keyframes grow{from{transform:scaleY(0)}}
+.rank{display:flex;align-items:center;gap:10px;margin-top:8px;font-weight:700}
+.rank b{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--pink);color:#fff;border:3px solid var(--ink);font:400 19px 'Bangers',cursive}
+.steps{counter-reset:s;display:grid;gap:14px;max-width:640px}
+.steps li{list-style:none;counter-increment:s;background:var(--paper);border:4px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px 16px 14px 64px;position:relative;font-weight:600}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;border:3px solid var(--ink);display:grid;place-items:center;font:400 22px 'Bangers',cursive}
+.seg{display:flex;gap:10px;margin:0 0 18px;flex-wrap:wrap}
+.seg .chip[aria-pressed="true"]{--c:var(--blue)}
+.sec-h{font-size:clamp(40px,7vw,64px);color:#fff;text-shadow:4px 4px 0 var(--ink),-2px -2px 0 var(--ink),2px -2px 0 var(--ink),-2px 2px 0 var(--ink);margin-bottom:26px;transform:rotate(-1.5deg);display:inline-block}
+.card{background:var(--paper);border:4px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:22px;max-width:480px;border-radius:6px}
+.card input{width:100%;font:500 17px 'Barlow',sans-serif;padding:12px;border:3px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);margin-bottom:10px}
+.msg{min-height:24px;font-weight:700;color:var(--red);margin-bottom:10px}
+.ok{color:var(--green)}
+.hide{display:none}
+footer{background:var(--ink);color:#fff;padding:28px 0;margin-top:30px;font-size:15px}
+footer a{color:var(--yellow)}
+#fly{position:fixed;inset:0;z-index:20;pointer-events:none;overflow:hidden}
+#hero{position:absolute;left:0;top:0;width:260px;will-change:transform}
+#hero svg{width:100%;height:auto;display:block;filter:drop-shadow(8px 10px 0 rgba(23,18,31,.35))}
+#lines{position:absolute;left:0;top:0;width:340px;height:120px;margin:-60px 0 0 -330px;background:repeating-linear-gradient(0deg,transparent 0 9px,#fff 9px 13px,transparent 13px 24px);border-right:0;opacity:0;transform-origin:right center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%);will-change:transform,opacity}
+#sw{position:absolute;left:0;top:0;font:400 clamp(54px,12vw,110px)/1 'Bangers',cursive;color:var(--yellow);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:6px 6px 0 var(--ink);letter-spacing:3px;opacity:0;white-space:nowrap;will-change:transform,opacity}
+@media (max-width:760px){
+ .nav{display:none}.p1,.p2,.p3,.p4,.p5,.p6{grid-column:span 6}
+ #hero{width:118px}#lines{width:200px;height:70px;margin:-35px 0 0 -196px}
+ .big{font-size:78px}.nums{grid-template-columns:repeat(5,1fr)}.nums button{aspect-ratio:1.4}
+ .title h1{box-shadow:6px 6px 0 var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}#sw,#lines{display:none}}
+</style>
+</head>
+<body>
+<div id="fly" aria-hidden="true"><div id="lines"></div><div id="hero"><svg viewBox="0 0 320 380" xmlns="http://www.w3.org/2000/svg" id="herosvg" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<filter id="ink" x="-8%" y="-8%" width="116%" height="116%">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G" result="w"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 .92  2 0 0 0 -1.38" result="gm"/>
+<feComposite in="gm" in2="w" operator="in" result="fl"/>
+<feMerge><feMergeNode in="w"/><feMergeNode in="fl"/></feMerge>
+</filter>
+<pattern id="h1" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0V7" stroke="#17121f" stroke-width="1.7" opacity=".55"/></pattern>
+<pattern id="dt" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#17121f" opacity=".4"/></pattern>
+</defs>
+<g filter="url(#ink)">
+<g stroke="#17121f" stroke-width="5">
+<path d="M128 118 C96 150 62 214 30 322 C62 304 82 312 98 346 C116 304 140 290 176 236 L182 124Z" fill="#e63946"/>
+<path d="M132 132 C106 176 86 232 68 296 C98 278 126 248 150 206Z" fill="#a8202e" stroke="none" opacity=".6"/>
+<path d="M132 132 C106 176 86 232 68 296 C98 278 126 248 150 206Z" fill="url(#h1)" stroke="none"/>
+<path d="M98 346 C104 302 128 264 152 232" fill="none" stroke-width="3"/>
+<path d="M126 122 C104 134 84 160 64 196 L82 212 C104 188 124 166 142 150Z" fill="#2f6bff"/>
+<path d="M60 196 L80 210" stroke-width="20"/><path d="M60 196 L80 210" stroke="#e63946" stroke-width="12" stroke-linecap="round"/>
+<path d="M52 192 C44 204 48 222 62 226 C72 228 82 218 78 206 C74 196 62 188 52 192Z" fill="#ffd2ac"/>
+<path d="M130 206 C122 246 108 284 86 322 L112 338 C136 300 152 258 160 216Z" fill="#2f6bff"/>
+<path d="M132 216 C126 252 114 282 98 312" fill="none" stroke="#6f9cff" stroke-width="5" opacity=".8"/>
+<path d="M82 318 L114 336 C120 348 112 360 98 362 C82 358 72 340 82 318Z" fill="#e63946"/>
+<path d="M85 324 L110 338" stroke="#ffd23f" stroke-width="8"/>
+<path d="M152 212 C156 252 160 292 178 330 L206 318 C194 280 188 244 182 208Z" fill="#2f6bff"/>
+<path d="M170 224 C174 262 182 296 194 322" fill="none" stroke="#1d47c4" stroke-width="7" opacity=".6" stroke-linecap="round"/>
+<path d="M176 326 L208 314 C222 322 222 340 208 350 C190 356 174 346 176 326Z" fill="#e63946"/>
+<path d="M178 326 L206 316" stroke="#ffd23f" stroke-width="8"/>
+<path d="M116 124 C120 98 184 96 190 124 L184 206 C170 222 140 222 126 208Z" fill="#2f6bff"/>
+<path d="M160 106 C180 106 188 114 190 124 L184 206 C176 214 168 218 158 220Z" fill="#1d47c4" stroke="none" opacity=".6"/>
+<path d="M160 106 C180 106 188 114 190 124 L184 206 C176 214 168 218 158 220Z" fill="url(#h1)" stroke="none"/>
+<path d="M126 134 L133 198" fill="none" stroke="#8fb2ff" stroke-width="6" opacity=".9"/>
+<path d="M127 196 L184 196 L183 212 C170 220 140 220 128 210Z" fill="#ffd23f"/>
+<rect x="148" y="196" width="14" height="16" rx="3" fill="#e0a800" stroke-width="3"/>
+<path d="M137 140 Q151 132 165 140 L165 178 Q151 170 137 178Z" fill="#ffd23f" stroke-width="3.5"/>
+<path d="M151 134 V173" stroke-width="3"/><path d="M141 149 L148 151M141 158 L148 160M154 151 L161 149M154 160 L161 158" stroke-width="2.5"/>
+<path d="M178 118 C204 100 232 78 244 52 L266 66 C252 98 226 124 196 144Z" fill="#2f6bff"/>
+<path d="M216 102 C232 86 242 72 247 56 L262 66 C254 90 238 108 220 126Z" fill="#1d47c4" stroke="none" opacity=".6"/>
+<path d="M216 102 C232 86 242 72 247 56 L262 66 C254 90 238 108 220 126Z" fill="url(#h1)" stroke="none"/>
+<path d="M243 54 L268 68" stroke-width="22"/><path d="M243 54 L268 68" stroke="#e63946" stroke-width="14" stroke-linecap="round"/>
+<path d="M242 48 C236 28 254 12 274 20 C290 28 292 48 280 60 C270 68 254 66 246 58Z" fill="#ffd2ac"/>
+<path d="M259 22 L263 42M271 26 L274 46" stroke-width="3"/>
+<path d="M140 100 L163 100 L165 122 L137 122Z" fill="#f0a97d"/>
+<ellipse cx="152" cy="78" rx="30" ry="34" fill="#ffd2ac"/>
+<path d="M126 88 C132 112 172 112 178 88 C170 102 134 102 126 88Z" fill="#f0a97d" stroke="none" opacity=".75"/>
+<path d="M126 88 C132 112 172 112 178 88 C170 102 134 102 126 88Z" fill="url(#dt)" stroke="none"/>
+<path d="M122 66 C140 54 166 54 182 66 L180 90 C166 84 138 84 124 90Z" fill="#e63946" stroke-width="4.5"/>
+<path d="M130 71 L148 74 L146 82 L132 80Z" fill="#fff" stroke-width="3"/><path d="M158 74 L176 71 L172 80 L158 82Z" fill="#fff" stroke-width="3"/>
+<circle cx="141" cy="77" r="2.8" fill="#17121f" stroke="none"/><circle cx="165" cy="77" r="2.8" fill="#17121f" stroke="none"/>
+<path d="M122 66 C116 40 140 26 162 30 C186 34 194 56 182 68 C176 56 164 48 150 50 C138 52 128 58 122 66Z" fill="#1b1226" stroke-width="4"/>
+<path d="M148 32 C140 16 160 8 170 22 C162 22 158 28 158 34Z" fill="#1b1226" stroke-width="4"/>
+<path d="M141 100 C150 107 161 106 169 97" fill="none" stroke-width="3.5"/>
+<circle cx="172" cy="95" r="5" fill="#ff8f8f" stroke="none" opacity=".5"/>
+<path d="M134 54 C142 46 154 44 162 47" fill="none" stroke="#fff" stroke-width="3" opacity=".45"/>
+<circle cx="125" cy="126" r="7" fill="#ffd23f" stroke-width="3"/>
+
+<g fill="none" stroke="#17121f" stroke-width="2.6">
+<path d="M98 346 C92 318 100 290 120 262"/><path d="M70 300 C92 282 112 262 130 236" stroke-width="2"/><path d="M46 318 C54 304 64 296 74 290" stroke-width="2"/>
+<path d="M132 150 C130 168 132 186 137 198"/><path d="M178 142 C180 160 178 182 173 198"/><path d="M130 112 C146 122 162 122 178 112" stroke-width="3"/>
+<path d="M104 330 C112 322 124 326 130 316" stroke-width="2.4"/><path d="M186 330 C192 322 202 322 206 316" stroke-width="2.4"/>
+<path d="M140 252 C144 246 150 244 156 246" stroke-width="2.2"/><path d="M168 262 C172 256 178 254 183 256" stroke-width="2.2"/>
+<path d="M132 205 L138 207M142 208 L148 210M168 210 L174 208" stroke-width="2"/>
+<path d="M214 92 C222 82 230 72 236 60" stroke-width="2.2"/>
+<path d="M152 84 C150 90 151 95 156 96" stroke-width="3"/>
+<path d="M126 70 C124 64 126 58 130 54" stroke-width="2.4"/>
+<path d="M176 96 C178 92 180 88 180 84" stroke-width="2.2"/>
+<path d="M250 12 L254 2M262 8 L268 0M276 14 L284 8" stroke-width="3.5"/>
+<path d="M214 150 C228 140 240 128 250 116" stroke-width="2" opacity=".0"/>
+</g>
+<g fill="none" stroke="#5a4778" stroke-width="2.2">
+<path d="M132 58 C140 46 152 42 164 44"/><path d="M128 64 C136 52 150 48 168 50"/><path d="M146 36 C150 28 158 24 166 28"/><path d="M168 40 C176 44 180 52 180 60"/>
+</g>
+</g></g></svg>
+
+</div><div id="sw">SWOOSH!</div></div>
+<header class="top"><div class="wrap"><a class="brand" href="#top-s">Comiclogged</a><nav class="nav" aria-label="Main"><a href="#features">Features</a><a href="#install">Install</a><a href="#account">Sign in</a></nav></div></header>
+<main>
+<section id="top-s"><div class="wrap"><div class="title">
+ <h1>Comiclogged</h1>
+ <p class="tag">Log every comic you read, rate it out of 10 and watch your favorites climb to the top.</p>
+ <div class="cta"><a class="btn" id="open" href="https://app.comiclogged.workers.dev/">Open the app</a><a class="btn alt" href="#install">Put it on my phone</a></div>
+</div></div></section>
+
+<section id="features"><div class="wrap">
+ <h2 class="sec-h">What’s inside</h2>
+ <div class="page">
+  <div class="pn p1"><span class="cap">Status</span><div class="in"><h3>Know where you stopped</h3><p>Every comic sits in one of five places. Tap one to try it.</p>
+   <div class="chips" id="chips">
+    <button class="chip" style="--c:#6b7280" data-m="Waiting on the shelf. Start it when you’re ready."><i></i>Backlog</button>
+    <button class="chip" style="--c:#2f6bff" data-m="You’re in the middle of it right now."><i></i>Reading</button>
+    <button class="chip" style="--c:#f08a1c" data-m="Taking a break. It will keep your place."><i></i>Paused</button>
+    <button class="chip" style="--c:#2fae5c" data-m="Done! Time to give it a score."><i></i>Finished</button>
+    <button class="chip" style="--c:#e63946" data-m="Not for you. No judgment."><i></i>Dropped</button>
+   </div><p id="stmsg">Pick a status above.</p></div></div>
+  <div class="pn p2"><span class="cap">Rating</span><div class="in"><h3>Score it out of 10</h3>
+   <div class="big" id="bigr"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span id="rv">9</span></div>
+   <div class="nums" id="nums"></div></div></div>
+  <div class="pn p3"><span class="cap">Search</span><div class="in"><h3>Find the real one</h3><p>Look up any series or a single issue, like “Marvel Mystery Comics #4”, and get its own cover.</p>
+   <div class="fake" style="margin-top:12px">Search any comic<span style="margin-left:auto;background:var(--red);color:#fff;border:3px solid var(--ink);border-radius:8px;padding:2px 10px;font-family:Bangers;font-size:20px">GO</span></div></div></div>
+  <div class="pn p4"><span class="cap">Stats</span><div class="in"><h3>See your habits</h3><p>Totals, average rating and a progress bar for what you’ve finished.</p>
+   <div class="bars"><i style="--c:#6b7280;height:40%"></i><i style="--c:#2f6bff;height:70%"></i><i style="--c:#f08a1c;height:30%"></i><i style="--c:#2fae5c;height:100%"></i><i style="--c:#e63946;height:20%"></i></div></div></div>
+  <div class="pn p5"><span class="cap">Top</span><div class="in"><h3>Your ranking</h3>
+   <div class="rank"><b>1</b>Your favorite</div><div class="rank"><b>2</b>Almost there</div><div class="rank"><b>3</b>Solid pick</div></div></div>
+  <div class="pn p6"><span class="cap">Account</span><div class="in"><h3>Sign in anywhere</h3><p>Make a free account inside the app and your library follows you to a new phone or after an update. No email needed.</p><p style="margin-top:12px"><a class="btn" href="#account" style="font-size:20px;padding:10px 16px">How it works</a></p></div></div>
+ </div>
+</div></section>
+
+<section id="install"><div class="wrap">
+ <h2 class="sec-h">Get it on your phone</h2>
+ <div class="seg" id="seg" role="group" aria-label="Choose your device">
+  <button class="chip" data-os="android" aria-pressed="true"><i></i>Android</button><button class="chip" data-os="ios" aria-pressed="false"><i></i>iPhone</button><button class="chip" data-os="desktop" aria-pressed="false"><i></i>Computer</button>
+ </div>
+ <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section id="account"><div class="wrap">
+ <h2 class="sec-h">Sign in</h2>
+ <div class="card"><h3 style="font-size:36px">Sign in inside the app</h3>
+  <p style="margin:10px 0 16px">Your account lives in the Comiclogged app, so there’s nothing to log into on this page. Open the app, tap <b>Sign in</b> at the top of your Library, and make an account with just a username and password. Your comics follow you after every update and on every new phone.</p>
+  <p><a class="btn" href="https://app.comiclogged.workers.dev/">Open the app</a></p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Comiclogged is a free, fan-made comic tracker. Comic data from <a href="https://versedb.com" target="_blank" rel="noopener">VerseDB</a>. All comic titles and covers belong to their publishers.</div></footer>
+
+<script>
+function $(i){return document.getElementById(i)}
+/* ---- status chips ---- */
+document.querySelectorAll("#chips .chip").forEach(function(c){c.setAttribute("aria-pressed","false");c.onclick=function(){document.querySelectorAll("#chips .chip").forEach(function(x){x.setAttribute("aria-pressed",x===c)});$("stmsg").textContent=c.dataset.m}});
+/* ---- rating demo ---- */
+var nb=$("nums");for(var n=1;n<=10;n++){var b=document.createElement("button");b.textContent=n;b.setAttribute("aria-pressed",n===9);b.setAttribute("aria-label","Rate "+n+" out of 10");b.onclick=(function(v,el){return function(){$("rv").textContent=v;nb.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===el)});var g=$("bigr");g.classList.remove("pop");void g.offsetWidth;g.classList.add("pop")}})(n,b);nb.appendChild(b)}
+/* ---- install steps ---- */
+var OS={android:["Tap <b>Open the app</b> at the top of this page. Use <b>Chrome</b>.","Tap the three dots menu in the top right.","Tap <b>Install app</b> (or <b>Add to Home screen</b>).","Open Comiclogged from your home screen. Sign in to get your library back."],
+ ios:["Tap <b>Open the app</b>. Use <b>Safari</b>.","Tap the Share button at the bottom of the screen.","Tap <b>Add to Home Screen</b>, then <b>Add</b>.","Open Comiclogged from your home screen. Sign in to get your library back."],
+ desktop:["Click <b>Open the app</b>. Chrome or Edge works best.","Click the install icon at the right end of the address bar.","Click <b>Install</b>. The app opens in its own window.","Sign in to get your library back."]};
+function showOS(k){$("steps").innerHTML=OS[k].map(function(s){return "<li>"+s+"</li>"}).join("");document.querySelectorAll("#seg .chip").forEach(function(c){c.setAttribute("aria-pressed",c.dataset.os===k)})}
+document.querySelectorAll("#seg .chip").forEach(function(c){c.onclick=function(){showOS(c.dataset.os)}});
+var ua=navigator.userAgent;showOS(/iPhone|iPad|iPod/.test(ua)?"ios":/Android/.test(ua)?"android":"desktop");
+/* ---- flying hero ---- */
+(function(){
+ var hero=$("hero"),lines=$("lines"),sw=$("sw"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+ var A=[[86,58,-12,.95],[14,60,16,.6],[84,58,-16,.6],[74,66,12,.6],[80,76,-8,.6]],ids=["top-s","features","install","account"],tops=[0,1,2,3,4];
+ function sm(t){return t*t*(3-2*t)}
+ function measure(){tops=ids.map(function(i){return $(i).getBoundingClientRect().top+scrollY});tops[0]=0;tops.push(Math.max(tops[3]+1,document.documentElement.scrollHeight-innerHeight+innerHeight*.35))}
+ function vals(y){var i=0;while(i<3&&y>=tops[i+1])i++;var t=sm(Math.min(1,Math.max(0,(y-tops[i])/Math.max(1,tops[i+1]-tops[i])))),a=A[i],b=A[i+1];return a.map(function(v,k){return v+(b[k]-v)*t})}
+ var cs=scrollY,vel=0,fade=0,dir=1,T=0;
+ addEventListener("resize",measure);addEventListener("load",measure);measure();
+ function frame(){
+  var prev=cs;cs+=(scrollY-cs)*.1;vel+=((cs-prev)-vel)*.3;
+  var sp=Math.abs(vel);if(sp>.8)dir=vel>0?1:-1;
+  var W=innerWidth,H=innerHeight,v=vals(cs);if(W<760)v[1]=Math.max(v[1],80);
+  var hw=hero.offsetWidth,hh=hero.offsetHeight||hw*1.19;T+=.03;
+  var x=v[0]/100*W-hw/2,y=v[1]/100*H-hh/2+Math.sin(T)*6,rot=v[2]-Math.max(-26,Math.min(26,vel*1.4)),sc=v[3]*(1+Math.min(.18,sp/160));
+  hero.style.transform="translate("+x+"px,"+y+"px) rotate("+rot+"deg) scale("+sc+")";
+  fade+=(Math.min(1,Math.max(0,(sp-2)/10))-fade)*.25;
+  lines.style.opacity=fade*.9;lines.style.transform="translate("+(x+hw*.5)+"px,"+(y+hh*.45)+"px) rotate("+(dir>0?-20:20)+"deg) scaleX("+(.6+fade*.9)+")";
+  sw.textContent=dir>0?"SWOOSH!":"WHOOSH!";
+  var sx=x+(dir>0?hw*.9:-sw.offsetWidth*.7);
+  var ss=.7+fade*.5,ew=sw.offsetWidth*ss;sw.style.opacity=Math.min(1,fade*1.6);sw.style.transform="translate("+Math.max(8-sw.offsetWidth*(1-ss)/2,Math.min(W-ew-8-sw.offsetWidth*(1-ss)/2,sx))+"px,"+Math.max(70,y-hh*.05)+"px) rotate("+(dir>0?-9:9)+"deg) scale("+(.7+fade*.5)+")";
+  requestAnimationFrame(frame)}
+ if(still){hero.style.position="absolute";hero.style.transform="translate("+(innerWidth>760?innerWidth*.68:innerWidth*.5)+"px,"+(innerWidth>760?140:430)+"px)";$("fly").style.position="absolute";$("fly").style.height="720px";return}
+ requestAnimationFrame(frame)})();
+</script>
+</body></html>
